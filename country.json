@@ -1,0 +1,990 @@
+{
+  "name": "Ecuador",
+  "slug": "ecuador",
+  "iso2": "EC",
+  "accent": "#FFD100",
+  "capital": "Quito",
+  "officialName": "República del Ecuador",
+  "tagline": "Quito and the provinces, through President Daniel Noboa's ministries.",
+  "population": "About 18 million",
+  "departmentsOnline": 17,
+  "languages": [
+    "Spanish",
+    "Kichwa",
+    "Shuar"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Noboa's ministries in the Spanish names used on Ecuadorian forms.",
+    "Province, canton and parish.",
+    "The cédula, the SRI and the health ministry stay apart."
+  ],
+  "priorityServices": [
+    "gobierno",
+    "cancilleria",
+    "defensa",
+    "finanzas",
+    "educacion",
+    "salud"
+  ],
+  "nationalFocus": "Keep the school year at Educación and clinical files at Salud Pública, and send tax work to Economía y Finanzas.",
+  "geo": {
+    "levels": [
+      "Provincia",
+      "Cantón",
+      "Parroquia"
+    ],
+    "regions": [
+      {
+        "name": "Pichincha",
+        "districts": [
+          {
+            "name": "Quito",
+            "areas": [
+              "Centro Histórico",
+              "La Mariscal",
+              "Calderón"
+            ]
+          },
+          {
+            "name": "Rumiñahui",
+            "areas": [
+              "Sangolquí",
+              "San Rafael"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Guayas",
+        "districts": [
+          {
+            "name": "Guayaquil",
+            "areas": [
+              "Tarqui",
+              "Ximena",
+              "Febres Cordero"
+            ]
+          },
+          {
+            "name": "Durán",
+            "areas": [
+              "Eloy Alfaro",
+              "El Recreo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Azuay",
+        "districts": [
+          {
+            "name": "Cuenca",
+            "areas": [
+              "El Sagrario",
+              "San Blas",
+              "Cañaribamba"
+            ]
+          },
+          {
+            "name": "Gualaceo",
+            "areas": [
+              "Gualaceo",
+              "Chordeleg"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Manabí",
+        "districts": [
+          {
+            "name": "Portoviejo",
+            "areas": [
+              "Portoviejo",
+              "Andrés de Vera"
+            ]
+          },
+          {
+            "name": "Manta",
+            "areas": [
+              "Manta",
+              "Tarqui"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "El Oro",
+        "districts": [
+          {
+            "name": "Machala",
+            "areas": [
+              "Machala",
+              "El Cambio"
+            ]
+          },
+          {
+            "name": "Santa Rosa",
+            "areas": [
+              "Santa Rosa",
+              "Bellavista"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Imbabura",
+        "districts": [
+          {
+            "name": "Ibarra",
+            "areas": [
+              "El Sagrario",
+              "Caranqui"
+            ]
+          },
+          {
+            "name": "Otavalo",
+            "areas": [
+              "Otavalo",
+              "San Pablo"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The president is both head of state and head of government and appoints the ministers.",
+  "executive": "President Daniel Noboa is head of state and head of government. Verified 2 December 2026 against the English Wikipedia list of current heads of state and government (last edited 30 November 2026) and the cabinet page cited below.",
+  "repoDescription": "Ecuador services for President Daniel Noboa: Ministerio de Salud Pública, Educación, the SRI at Economía y Finanzas, and Inclusión Económica y Social, across the provinces.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Daniel_Noboa",
+    "https://www.presidencia.gob.ec/"
+  ],
+  "ministries": [
+    {
+      "slug": "gobierno",
+      "name": "Ministerio de Gobierno (Interior)",
+      "description": "Ministerio de Gobierno (Interior) is the desk residents of República del Ecuador use for Cédula de identidad, Denuncia en la Policía Nacional, and Autorización de evento. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Cédula de identidad",
+          "description": "Cédula de identidad is a live service of Ministerio de Gobierno (Interior). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Denuncia en la Policía Nacional",
+          "description": "Denuncia en la Policía Nacional is a live service of Ministerio de Gobierno (Interior). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Autorización de evento",
+          "description": "Autorización de evento is a live service of Ministerio de Gobierno (Interior). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Cédula de identidad file was sent back because the name on the form does not match the civil register used by Ministerio de Gobierno (Interior).",
+        "The receipt for Denuncia en la Policía Nacional is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Autorización de evento without travelling twice."
+      ],
+      "documentTips": [
+        "For Cédula de identidad, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Denuncia en la Policía Nacional, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cédula de identidad",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Gobierno (Interior). Ask whether Cédula de identidad is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Cédula de identidad with the name and date already held for Denuncia en la Policía Nacional."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Autorización de evento."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cancilleria",
+      "name": "Ministerio de Relaciones Exteriores y Movilidad Humana (Foreign Affairs and Human Mobility)",
+      "description": "Ministerio de Relaciones Exteriores y Movilidad Humana (Foreign Affairs and Human Mobility) is the desk residents of República del Ecuador use for Pasaporte ecuatoriano, Apostilla, and Visa de residencia. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Pasaporte ecuatoriano",
+          "description": "Pasaporte ecuatoriano is a live service of Ministerio de Relaciones Exteriores y Movilidad Humana (Foreign Affairs and Human Mobility). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Apostilla",
+          "description": "Apostilla is a live service of Ministerio de Relaciones Exteriores y Movilidad Humana (Foreign Affairs and Human Mobility). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Visa de residencia",
+          "description": "Visa de residencia is a live service of Ministerio de Relaciones Exteriores y Movilidad Humana (Foreign Affairs and Human Mobility). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Pasaporte ecuatoriano file was sent back because the name on the form does not match the civil register used by Ministerio de Relaciones Exteriores y Movilidad Humana (Foreign Affairs and Human Mobility).",
+        "The receipt for Apostilla is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Visa de residencia without travelling twice."
+      ],
+      "documentTips": [
+        "For Pasaporte ecuatoriano, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Apostilla, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Pasaporte ecuatoriano",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Relaciones Exteriores y Movilidad Humana (Foreign Affairs and Human Mobility). Ask whether Pasaporte ecuatoriano is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Pasaporte ecuatoriano with the name and date already held for Apostilla."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Visa de residencia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "defensa",
+      "name": "Ministerio de Defensa Nacional (Defence)",
+      "description": "Ministerio de Defensa Nacional (Defence) is the desk residents of República del Ecuador use for Registro militar, Reservista, and Autorización de zona. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Registro militar",
+          "description": "Registro militar is a live service of Ministerio de Defensa Nacional (Defence). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Reservista",
+          "description": "Reservista is a live service of Ministerio de Defensa Nacional (Defence). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Autorización de zona",
+          "description": "Autorización de zona is a live service of Ministerio de Defensa Nacional (Defence). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Registro militar file was sent back because the name on the form does not match the civil register used by Ministerio de Defensa Nacional (Defence).",
+        "The receipt for Reservista is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Autorización de zona without travelling twice."
+      ],
+      "documentTips": [
+        "For Registro militar, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Reservista, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registro militar",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Defensa Nacional (Defence). Ask whether Registro militar is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Registro militar with the name and date already held for Reservista."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Autorización de zona."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finanzas",
+      "name": "Ministerio de Economía y Finanzas (Economy and Finance)",
+      "description": "Ministerio de Economía y Finanzas (Economy and Finance) is the desk residents of República del Ecuador use for Declaración en el SRI, RUC, and Certificado de cumplimiento tributario. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Banknote",
+      "services": [
+        {
+          "name": "Declaración en el SRI",
+          "description": "Declaración en el SRI is a live service of Ministerio de Economía y Finanzas (Economy and Finance). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "RUC",
+          "description": "RUC is a live service of Ministerio de Economía y Finanzas (Economy and Finance). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Certificado de cumplimiento tributario",
+          "description": "Certificado de cumplimiento tributario is a live service of Ministerio de Economía y Finanzas (Economy and Finance). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Declaración en el SRI file was sent back because the name on the form does not match the civil register used by Ministerio de Economía y Finanzas (Economy and Finance).",
+        "The receipt for RUC is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Certificado de cumplimiento tributario without travelling twice."
+      ],
+      "documentTips": [
+        "For Declaración en el SRI, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For RUC, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Declaración en el SRI",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Economía y Finanzas (Economy and Finance). Ask whether Declaración en el SRI is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Declaración en el SRI with the name and date already held for RUC."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Certificado de cumplimiento tributario."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "educacion",
+      "name": "Ministerio de Educación (Education)",
+      "description": "Ministerio de Educación (Education) is the desk residents of República del Ecuador use for Matrícula escolar, Título de bachiller, and Beca de educación. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "GraduationCap",
+      "role": "education",
+      "services": [
+        {
+          "name": "Matrícula escolar",
+          "description": "Matrícula escolar is a live service of Ministerio de Educación (Education). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Título de bachiller",
+          "description": "Título de bachiller is a live service of Ministerio de Educación (Education). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Beca de educación",
+          "description": "Beca de educación is a live service of Ministerio de Educación (Education). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Matrícula escolar file was sent back because the name on the form does not match the civil register used by Ministerio de Educación (Education).",
+        "The receipt for Título de bachiller is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Beca de educación without travelling twice."
+      ],
+      "documentTips": [
+        "For Matrícula escolar, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Título de bachiller, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Matrícula escolar",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Educación (Education). Ask whether Matrícula escolar is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Matrícula escolar with the name and date already held for Título de bachiller."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Beca de educación."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "salud",
+      "name": "Ministerio de Salud Pública (Public Health)",
+      "description": "Ministerio de Salud Pública (Public Health) is the desk residents of República del Ecuador use for Carné de vacunación, Historia clínica del MSP, and Habilitación de establecimiento de salud. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HeartPulse",
+      "role": "health",
+      "services": [
+        {
+          "name": "Carné de vacunación",
+          "description": "Carné de vacunación is a live service of Ministerio de Salud Pública (Public Health). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Historia clínica del MSP",
+          "description": "Historia clínica del MSP is a live service of Ministerio de Salud Pública (Public Health). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Habilitación de establecimiento de salud",
+          "description": "Habilitación de establecimiento de salud is a live service of Ministerio de Salud Pública (Public Health). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Carné de vacunación file was sent back because the name on the form does not match the civil register used by Ministerio de Salud Pública (Public Health).",
+        "The receipt for Historia clínica del MSP is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Habilitación de establecimiento de salud without travelling twice."
+      ],
+      "documentTips": [
+        "For Carné de vacunación, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Historia clínica del MSP, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carné de vacunación",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Salud Pública (Public Health). Ask whether Carné de vacunación is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Carné de vacunación with the name and date already held for Historia clínica del MSP."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Habilitación de establecimiento de salud."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agricultura",
+      "name": "Ministerio de Agricultura y Ganadería (Agriculture)",
+      "description": "Ministerio de Agricultura y Ganadería (Agriculture) is the desk residents of República del Ecuador use for Cédula del productor, Guía de movilización agropecuaria, and Kit agrícola. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Wheat",
+      "services": [
+        {
+          "name": "Cédula del productor",
+          "description": "Cédula del productor is a live service of Ministerio de Agricultura y Ganadería (Agriculture). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Guía de movilización agropecuaria",
+          "description": "Guía de movilización agropecuaria is a live service of Ministerio de Agricultura y Ganadería (Agriculture). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Kit agrícola",
+          "description": "Kit agrícola is a live service of Ministerio de Agricultura y Ganadería (Agriculture). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Cédula del productor file was sent back because the name on the form does not match the civil register used by Ministerio de Agricultura y Ganadería (Agriculture).",
+        "The receipt for Guía de movilización agropecuaria is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Kit agrícola without travelling twice."
+      ],
+      "documentTips": [
+        "For Cédula del productor, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Guía de movilización agropecuaria, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cédula del productor",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Agricultura y Ganadería (Agriculture). Ask whether Cédula del productor is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Cédula del productor with the name and date already held for Guía de movilización agropecuaria."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Kit agrícola."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ambiente",
+      "name": "Ministerio del Ambiente, Agua y Transición Ecológica (Environment and Water)",
+      "description": "Ministerio del Ambiente, Agua y Transición Ecológica (Environment and Water) is the desk residents of República del Ecuador use for Licencia ambiental, Autorización de uso de agua, and Denuncia ambiental. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Trees",
+      "services": [
+        {
+          "name": "Licencia ambiental",
+          "description": "Licencia ambiental is a live service of Ministerio del Ambiente, Agua y Transición Ecológica (Environment and Water). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Autorización de uso de agua",
+          "description": "Autorización de uso de agua is a live service of Ministerio del Ambiente, Agua y Transición Ecológica (Environment and Water). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Denuncia ambiental",
+          "description": "Denuncia ambiental is a live service of Ministerio del Ambiente, Agua y Transición Ecológica (Environment and Water). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Licencia ambiental file was sent back because the name on the form does not match the civil register used by Ministerio del Ambiente, Agua y Transición Ecológica (Environment and Water).",
+        "The receipt for Autorización de uso de agua is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Denuncia ambiental without travelling twice."
+      ],
+      "documentTips": [
+        "For Licencia ambiental, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Autorización de uso de agua, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licencia ambiental",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio del Ambiente, Agua y Transición Ecológica (Environment and Water). Ask whether Licencia ambiental is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Licencia ambiental with the name and date already held for Autorización de uso de agua."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Denuncia ambiental."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transporte",
+      "name": "Ministerio de Transporte y Obras Públicas (Transport and Public Works)",
+      "description": "Ministerio de Transporte y Obras Públicas (Transport and Public Works) is the desk residents of República del Ecuador use for Licencia de conducir, Matrícula vehicular, and Queja de vía. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Bus",
+      "services": [
+        {
+          "name": "Licencia de conducir",
+          "description": "Licencia de conducir is a live service of Ministerio de Transporte y Obras Públicas (Transport and Public Works). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Matrícula vehicular",
+          "description": "Matrícula vehicular is a live service of Ministerio de Transporte y Obras Públicas (Transport and Public Works). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Queja de vía",
+          "description": "Queja de vía is a live service of Ministerio de Transporte y Obras Públicas (Transport and Public Works). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Licencia de conducir file was sent back because the name on the form does not match the civil register used by Ministerio de Transporte y Obras Públicas (Transport and Public Works).",
+        "The receipt for Matrícula vehicular is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Queja de vía without travelling twice."
+      ],
+      "documentTips": [
+        "For Licencia de conducir, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Matrícula vehicular, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licencia de conducir",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Transporte y Obras Públicas (Transport and Public Works). Ask whether Licencia de conducir is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Licencia de conducir with the name and date already held for Matrícula vehicular."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Queja de vía."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "energia",
+      "name": "Ministerio de Energía y Minas (Energy and Mines)",
+      "description": "Ministerio de Energía y Minas (Energy and Mines) is the desk residents of República del Ecuador use for Contrato de servicio eléctrico, Título minero, and Plan de combustibles. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Zap",
+      "services": [
+        {
+          "name": "Contrato de servicio eléctrico",
+          "description": "Contrato de servicio eléctrico is a live service of Ministerio de Energía y Minas (Energy and Mines). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Título minero",
+          "description": "Título minero is a live service of Ministerio de Energía y Minas (Energy and Mines). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Plan de combustibles",
+          "description": "Plan de combustibles is a live service of Ministerio de Energía y Minas (Energy and Mines). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Contrato de servicio eléctrico file was sent back because the name on the form does not match the civil register used by Ministerio de Energía y Minas (Energy and Mines).",
+        "The receipt for Título minero is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Plan de combustibles without travelling twice."
+      ],
+      "documentTips": [
+        "For Contrato de servicio eléctrico, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Título minero, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Contrato de servicio eléctrico",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Energía y Minas (Energy and Mines). Ask whether Contrato de servicio eléctrico is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Contrato de servicio eléctrico with the name and date already held for Título minero."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Plan de combustibles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "inclusion",
+      "name": "Ministerio de Inclusión Económica y Social (Economic and Social Inclusion)",
+      "description": "Ministerio de Inclusión Económica y Social (Economic and Social Inclusion) is the desk residents of República del Ecuador use for Bono de desarrollo humano, Desarrollo infantil, and Pensión para adultos mayores. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HandHeart",
+      "services": [
+        {
+          "name": "Bono de desarrollo humano",
+          "description": "Bono de desarrollo humano is a live service of Ministerio de Inclusión Económica y Social (Economic and Social Inclusion). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Desarrollo infantil",
+          "description": "Desarrollo infantil is a live service of Ministerio de Inclusión Económica y Social (Economic and Social Inclusion). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Pensión para adultos mayores",
+          "description": "Pensión para adultos mayores is a live service of Ministerio de Inclusión Económica y Social (Economic and Social Inclusion). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Bono de desarrollo humano file was sent back because the name on the form does not match the civil register used by Ministerio de Inclusión Económica y Social (Economic and Social Inclusion).",
+        "The receipt for Desarrollo infantil is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Pensión para adultos mayores without travelling twice."
+      ],
+      "documentTips": [
+        "For Bono de desarrollo humano, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Desarrollo infantil, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Bono de desarrollo humano",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Inclusión Económica y Social (Economic and Social Inclusion). Ask whether Bono de desarrollo humano is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Bono de desarrollo humano with the name and date already held for Desarrollo infantil."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Pensión para adultos mayores."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mujer",
+      "name": "Ministerio de la Mujer y Derechos Humanos (Women and Human Rights)",
+      "description": "Ministerio de la Mujer y Derechos Humanos (Women and Human Rights) is the desk residents of República del Ecuador use for Ruta de atención a la violencia, Casa de acogida, and Defensoría de derechos. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "Ruta de atención a la violencia",
+          "description": "Ruta de atención a la violencia is a live service of Ministerio de la Mujer y Derechos Humanos (Women and Human Rights). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Casa de acogida",
+          "description": "Casa de acogida is a live service of Ministerio de la Mujer y Derechos Humanos (Women and Human Rights). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Defensoría de derechos",
+          "description": "Defensoría de derechos is a live service of Ministerio de la Mujer y Derechos Humanos (Women and Human Rights). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Ruta de atención a la violencia file was sent back because the name on the form does not match the civil register used by Ministerio de la Mujer y Derechos Humanos (Women and Human Rights).",
+        "The receipt for Casa de acogida is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Defensoría de derechos without travelling twice."
+      ],
+      "documentTips": [
+        "For Ruta de atención a la violencia, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Casa de acogida, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Ruta de atención a la violencia",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de la Mujer y Derechos Humanos (Women and Human Rights). Ask whether Ruta de atención a la violencia is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Ruta de atención a la violencia with the name and date already held for Casa de acogida."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Defensoría de derechos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "trabajo",
+      "name": "Ministerio del Trabajo (Labour)",
+      "description": "Ministerio del Trabajo (Labour) is the desk residents of República del Ecuador use for Contrato registrado, Acta de finiquito, and Inspección laboral. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "Contrato registrado",
+          "description": "Contrato registrado is a live service of Ministerio del Trabajo (Labour). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Acta de finiquito",
+          "description": "Acta de finiquito is a live service of Ministerio del Trabajo (Labour). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Inspección laboral",
+          "description": "Inspección laboral is a live service of Ministerio del Trabajo (Labour). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Contrato registrado file was sent back because the name on the form does not match the civil register used by Ministerio del Trabajo (Labour).",
+        "The receipt for Acta de finiquito is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Inspección laboral without travelling twice."
+      ],
+      "documentTips": [
+        "For Contrato registrado, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Acta de finiquito, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Contrato registrado",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio del Trabajo (Labour). Ask whether Contrato registrado is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Contrato registrado with the name and date already held for Acta de finiquito."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Inspección laboral."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "turismo",
+      "name": "Ministerio de Turismo (Tourism)",
+      "description": "Ministerio de Turismo (Tourism) is the desk residents of República del Ecuador use for Registro de establecimiento turístico, Licencia de guía, and Categoría hotelera. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Plane",
+      "services": [
+        {
+          "name": "Registro de establecimiento turístico",
+          "description": "Registro de establecimiento turístico is a live service of Ministerio de Turismo (Tourism). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Licencia de guía",
+          "description": "Licencia de guía is a live service of Ministerio de Turismo (Tourism). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Categoría hotelera",
+          "description": "Categoría hotelera is a live service of Ministerio de Turismo (Tourism). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Registro de establecimiento turístico file was sent back because the name on the form does not match the civil register used by Ministerio de Turismo (Tourism).",
+        "The receipt for Licencia de guía is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Categoría hotelera without travelling twice."
+      ],
+      "documentTips": [
+        "For Registro de establecimiento turístico, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Licencia de guía, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registro de establecimiento turístico",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Turismo (Tourism). Ask whether Registro de establecimiento turístico is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Registro de establecimiento turístico with the name and date already held for Licencia de guía."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Categoría hotelera."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cultura",
+      "name": "Ministerio de Cultura y Patrimonio (Culture and Heritage)",
+      "description": "Ministerio de Cultura y Patrimonio (Culture and Heritage) is the desk residents of República del Ecuador use for Registro de artista, Declaratoria de patrimonio, and Fondo de cultura. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "BookOpen",
+      "services": [
+        {
+          "name": "Registro de artista",
+          "description": "Registro de artista is a live service of Ministerio de Cultura y Patrimonio (Culture and Heritage). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Declaratoria de patrimonio",
+          "description": "Declaratoria de patrimonio is a live service of Ministerio de Cultura y Patrimonio (Culture and Heritage). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Fondo de cultura",
+          "description": "Fondo de cultura is a live service of Ministerio de Cultura y Patrimonio (Culture and Heritage). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Registro de artista file was sent back because the name on the form does not match the civil register used by Ministerio de Cultura y Patrimonio (Culture and Heritage).",
+        "The receipt for Declaratoria de patrimonio is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Fondo de cultura without travelling twice."
+      ],
+      "documentTips": [
+        "For Registro de artista, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Declaratoria de patrimonio, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registro de artista",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Cultura y Patrimonio (Culture and Heritage). Ask whether Registro de artista is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Registro de artista with the name and date already held for Declaratoria de patrimonio."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Fondo de cultura."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "deporte",
+      "name": "Ministerio del Deporte (Sport)",
+      "description": "Ministerio del Deporte (Sport) is the desk residents of República del Ecuador use for Registro de federación, Beca deportiva, and Uso de escenario. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "Registro de federación",
+          "description": "Registro de federación is a live service of Ministerio del Deporte (Sport). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Beca deportiva",
+          "description": "Beca deportiva is a live service of Ministerio del Deporte (Sport). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Uso de escenario",
+          "description": "Uso de escenario is a live service of Ministerio del Deporte (Sport). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Registro de federación file was sent back because the name on the form does not match the civil register used by Ministerio del Deporte (Sport).",
+        "The receipt for Beca deportiva is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Uso de escenario without travelling twice."
+      ],
+      "documentTips": [
+        "For Registro de federación, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Beca deportiva, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registro de federación",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio del Deporte (Sport). Ask whether Registro de federación is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Registro de federación with the name and date already held for Beca deportiva."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Uso de escenario."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "vivienda",
+      "name": "Ministerio de Desarrollo Urbano y Vivienda (Housing)",
+      "description": "Ministerio de Desarrollo Urbano y Vivienda (Housing) is the desk residents of República del Ecuador use for Bono de vivienda, Permiso de construcción, and Regularización de asentamiento. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Home",
+      "services": [
+        {
+          "name": "Bono de vivienda",
+          "description": "Bono de vivienda is a live service of Ministerio de Desarrollo Urbano y Vivienda (Housing). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Permiso de construcción",
+          "description": "Permiso de construcción is a live service of Ministerio de Desarrollo Urbano y Vivienda (Housing). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Regularización de asentamiento",
+          "description": "Regularización de asentamiento is a live service of Ministerio de Desarrollo Urbano y Vivienda (Housing). The counter in República del Ecuador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Bono de vivienda file was sent back because the name on the form does not match the civil register used by Ministerio de Desarrollo Urbano y Vivienda (Housing).",
+        "The receipt for Permiso de construcción is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Regularización de asentamiento without travelling twice."
+      ],
+      "documentTips": [
+        "For Bono de vivienda, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Permiso de construcción, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Bono de vivienda",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Desarrollo Urbano y Vivienda (Housing). Ask whether Bono de vivienda is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Bono de vivienda with the name and date already held for Permiso de construcción."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Regularización de asentamiento."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
